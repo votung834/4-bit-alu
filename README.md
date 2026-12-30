@@ -1,9 +1,11 @@
 # 4-bit Arithmetic Logic Unit
 
-**V0.3 · Four operations with result selection and an overflow flag, simulated in Tinkercad**
-74HC283 · 74HC86 · 74HC08 · 74HC11 · 74HC32 · DIP switches · LEDs
+**V0.4 · Four operations with an overflow flag, tested on all 1,024 inputs, simulated in Tinkercad**
+74HC283 · 74HC86 · 74HC08 · 74HC11 · 74HC32 · Arduino Uno
 
 A simulated 4-bit ALU, built in stages. It adds, subtracts, and computes bitwise AND and OR. Two switches, S1 and S0, choose the operation. Addition and subtraction share a single 74HC283: S0 controls four XOR gates that invert B, and also drives the carry-in, so A − B is computed as A + (NOT B) + 1.
+
+**[Technical report](docs/technical-report.md)**
 
 ![4-bit ALU in Tinkercad](results/v0.3/alu-circuit.jpg)
 
@@ -14,13 +16,22 @@ A simulated 4-bit ALU, built in stages. It adds, subtracts, and computes bitwise
 | 10 | A AND B |
 | 11 | A OR B |
 
+- V0.4: [wiring](docs/v0.4-wiring.md) · [test log](data/v0.4-exhaustive-test.csv) · [test code](test) · [screenshots](results/v0.4)
 - V0.3: [wiring](docs/v0.3-wiring.md) · [test cases](data/v0.3-test-cases.csv) · [screenshots](results/v0.3)
 - V0.2: [wiring](docs/v0.2-wiring.md) · [test cases](data/v0.2-test-cases.csv) · [screenshots](results/v0.2)
 - V0.1: [wiring](docs/v0.1-wiring.md) · [test cases](data/v0.1-test-cases.csv) · [screenshots](results/v0.1)
+- [Tinkercad links and connection lists](circuits)
 
-## V0.3 results
+## Results
 
-The simulated circuit gave the expected output in all 32 test cases, eight for each operation. The ALU has 1,024 input combinations, so most are not yet checked in Tinkercad. A script set the switches and read the LEDs in the running simulation.
+An Arduino Uno in the simulation applied every input combination and logged the outputs. A Python script compared the log with a separate model.
+
+| Operation | Correct | Overflow = 1 |
+|---|---:|---:|
+| A + B | 256 / 256 | 64 |
+| A − B | 256 / 256 | 64 |
+| A AND B | 256 / 256 | 0 |
+| A OR B | 256 / 256 | 0 |
 
 Selected cases:
 
@@ -37,13 +48,11 @@ Selected cases:
 
 In subtraction, Carry = 1 means no borrow and Carry = 0 means a borrow. Carry has no meaning for AND and OR.
 
-Before wiring, the pin-level connection list was also checked with a Python logic model over all 1,024 combinations, with no mismatches. That checks the design, not the Tinkercad circuit.
-
 ## Stages
 
 1. V0.1: 4-bit adder (done)
 2. V0.2: subtraction (done)
 3. V0.3: AND, OR, result selection and overflow flag (done)
-4. V0.4: automated test of all 1,024 input combinations with an Arduino
+4. V0.4: automated test of all 1,024 input combinations with an Arduino (done)
 
 All work is simulation only. No physical circuit has been built.
