@@ -1,0 +1,74 @@
+kind,name,from,to
+IC,74HC86,1:F13,1:F19
+IC,74HC283,1:F20,1:F27
+LED,Carry,1:A34,1:A33
+LED,S3,1:A40,1:A39
+LED,S2,1:A46,1:A45
+LED,S1,1:A52,1:A51
+LED,S0,1:A58,1:A57
+resistor,1k,1:F34,1:D34
+resistor,1k,1:F40,1:D40
+resistor,1k,1:F46,1:D46
+resistor,1k,1:F52,1:D52
+resistor,1k,1:F58,1:D58
+DIP switch,A3,1:F2,1:E2
+DIP switch,A2,1:F3,1:E3
+DIP switch,A1,1:E4,1:F4
+DIP switch,A0,1:E5,1:F5
+DIP switch,B3,1:F8,1:E8
+DIP switch,B2,1:F9,1:E9
+DIP switch,B1,1:E10,1:F10
+DIP switch,B0,1:E11,1:F11
+resistor,10k,1:A2,1:top-2
+resistor,10k,1:A3,1:top-3
+resistor,10k,1:A8,1:top-8
+resistor,10k,1:A9,1:top-9
+resistor,10k,1:I4,1:bottom-4
+resistor,10k,1:I5,1:bottom-5
+resistor,10k,1:I10,1:bottom-10
+resistor,10k,1:I11,1:bottom-11
+wire,red,1:H2,1:bottom+2
+wire,red,1:H3,1:bottom+3
+wire,red,1:H8,1:bottom+8
+wire,red,1:H9,1:bottom+9
+wire,red,1:A4,1:top+4
+wire,red,1:A5,1:top+5
+wire,red,1:A10,1:top+10
+wire,red,1:A11,1:top+11
+wire,red,Supply.5V,1:bottom+1
+wire,black,Supply.GND,1:bottom-1
+wire,red,1:A20,1:top+20
+wire,red,1:A13,1:top+13
+wire,red,1:top+60,1:bottom+60
+wire,black,1:J27,1:bottom-27
+wire,black,1:J19,1:bottom-19
+wire,black,1:E33,1:bottom-33
+wire,black,1:E39,1:bottom-39
+wire,black,1:E45,1:bottom-45
+wire,black,1:E51,1:bottom-51
+wire,black,1:E57,1:bottom-57
+wire,black,1:top-60,1:bottom-60
+wire,turquoise,1:B2,1:B24
+wire,turquoise,1:C3,1:C22
+wire,turquoise,1:H4,1:J22
+wire,turquoise,1:G5,1:G24
+wire,green,1:D8,1:A15
+wire,green,1:D9,1:D17
+wire,green,1:H10,1:J13
+wire,green,1:H11,1:H16
+wire,yellow,1:H17,1:D18
+wire,yellow,1:I17,1:J14
+wire,yellow,1:A14,1:A18
+wire,yellow,1:J17,1:H26
+wire,purple,1:I21,1:J15
+wire,purple,1:D19,1:D21
+wire,purple,1:A16,1:D25
+wire,purple,1:H18,1:H25
+wire,blue,1:C27,1:G34
+wire,orange,1:J20,1:J52
+wire,orange,1:I23,1:I58
+wire,orange,1:C23,1:G46
+wire,orange,1:B26,1:G40
+wire,yellow,SUB.common,1:J26
+wire,black,SUB.left,1:bottom-16
+wire,red,SUB.right,1:bottom+23
