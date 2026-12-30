@@ -6,7 +6,7 @@
 | V0.3 | [4-bit ALU V0.3](https://www.tinkercad.com/things/1EFZJ76EHly) | [v0.3-connections.csv](v0.3-connections.csv) |
 | V0.4 | [4-bit ALU V0.4](https://www.tinkercad.com/things/2phX1NyznzT) | [v0.4-connections.csv](v0.4-connections.csv) |
 
-The Tinkercad links open only for the owner while the designs are private. V0.1 was developed into V0.2 and has no separate design. Its wiring is in [docs](../docs/v0.1-wiring.md).
+V0.1 was developed into V0.2 and has no separate design. Its wiring is in [docs](../docs/v0.1-wiring.md).
 
 The lists contain every component and wire, read from the saved designs, so each circuit can be rebuilt by hand.
 
