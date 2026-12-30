@@ -2,9 +2,9 @@
 
 | Version | Tinkercad design | Connection list |
 |---|---|---|
-| V0.2 | [4-bit ALU V0.2](https://www.tinkercad.com/things/lrgJ2fRLwxv) | [v0.2-connections.csv](v0.2-connections.csv) |
-| V0.3 | [4-bit ALU V0.3](https://www.tinkercad.com/things/1EFZJ76EHly) | [v0.3-connections.csv](v0.3-connections.csv) |
-| V0.4 | [4-bit ALU V0.4](https://www.tinkercad.com/things/2phX1NyznzT) | [v0.4-connections.csv](v0.4-connections.csv) |
+| V0.2 | [4-bit ALU V0.2](https://www.tinkercad.com/things/lrgJ2fRLwxv-4-bit-alu-v02?sharecode=UtT5ZRjNIpa2t6nbluDxQtSIlfNanogsrUphq_r2_TM) | [v0.2-connections.csv](v0.2-connections.csv) |
+| V0.3 | [4-bit ALU V0.3](https://www.tinkercad.com/things/1EFZJ76EHly-4-bit-alu-v03?sharecode=cbVBj_bGUNCeIGE20V1KHUE5NNnNSu0ImgOC4BoInHQ) | [v0.3-connections.csv](v0.3-connections.csv) |
+| V0.4 | [4-bit ALU V0.4](https://www.tinkercad.com/things/2phX1NyznzT-4-bit-alu-v04?sharecode=yG_JVWIbuntCAAcEb6k9ASp3mfNMkCHvmkcep_Ai844) | [v0.4-connections.csv](v0.4-connections.csv) |
 
 V0.1 was developed into V0.2 and has no separate design. Its wiring is in [docs](../docs/v0.1-wiring.md).
 
